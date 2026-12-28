@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101b18">
+    <meta name="description" content="Explore residential property areas, buying guidance and real-estate resources in Prayagraj, Uttar Pradesh.">
+    <title>Prayag Property Guide | Real Estate in Prayagraj</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <div class="topbar">
+      <div class="wrap"><span>PROPERTY GUIDANCE · PRAYAGRAJ, UTTAR PRADESH</span><span>Independent information resource · Not a brokerage claim</span></div>
+    </div>
+    <header class="header">
+      <div class="wrap nav">
+        <a class="brand" href="#home"><span class="brand-mark">P</span><span><span class="brand-name">Prayag Property Guide</span><span class="brand-sub">REAL ESTATE · PRAYAGRAJ</span></span></a>
+        <button class="menu-toggle" aria-label="Toggle navigation" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+        <nav class="links"><a href="#home">Home</a><a href="#locations">Locations</a><a href="#guidance">Buying Guide</a><a href="#checklist">Due Diligence</a><a href="#contact" class="btn btn-dark">Send an Enquiry ↗</a></nav>
+      </div>
+    </header>
+    <main>
+      <section class="hero" id="home">
+        <div class="wrap">
+          <div class="hero-content">
+            <div class="eyebrow">A considered approach to property</div>
+            <h1>Find your place<br>in <em>Prayagraj.</em></h1>
+            <p>Explore the city’s residential neighbourhoods, understand the property-buying process and prepare the right questions before you make a decision.</p>
+            <div class="hero-actions"><a class="btn" href="#locations">Explore local areas ↗</a><a class="btn btn-outline" href="#guidance">Buyer’s guide</a></div>
+            <div class="hero-note">A local real-estate information concept. No unverified property listings, prices, agent credentials or availability are presented as facts.</div>
+          </div>
+        </div>
+      </section>
+      <div class="wrap">
+        <div class="search-panel" aria-label="Area guide filters">
+          <div class="field"><label for="areaSelect">Explore an area</label><select id="areaSelect">
+              <option value="all">All neighbourhood guides</option>
+              <option value="civil">Civil Lines</option>
+              <option value="jhunsi">Jhunsi</option>
+              <option value="naini">Naini</option>
+              <option value="jhalwa">Jhalwa</option>
+              <option value="phaphamau">Phaphamau</option>
+            </select></div>
+          <div class="field"><label for="purposeSelect">Property purpose</label><select id="purposeSelect">
+              <option>Home to live in</option>
+              <option>Plot research</option>
+              <option>Investment research</option>
+              <option>Commercial property</option>
+            </select></div>
+          <div class="field"><label for="typeSelect">Property type</label><select id="typeSelect">
+              <option>Any property type</option>
+              <option>Apartment / Flat</option>
+              <option>Independent house</option>
+              <option>Residential plot</option>
+              <option>Commercial space</option>
+            </select></div>
+          <button class="btn btn-dark" onclick="filterAreas()">View area guide ↗</button>
+        </div>
+      </div>
+      <section class="areas" id="locations">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <div class="eyebrow">Know the neighbourhood</div>
+              <h2 class="serif">Explore Prayagraj</h2>
+            </div>
+            <p>Every locality has a different character. Start with the area, then verify the exact street, access, services and legal status of any property.</p>
+          </div>
+          <div class="area-grid" id="areaGrid">
+            <article class="area-card" data-area="civil">
+              <div class="area-img"><img loading="lazy" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" alt="Contemporary residential architecture"></div>
+              <div class="area-body">
+                <h3>Civil Lines</h3>
+                <p>A prominent central part of the city, known for established commercial streets and civic amenities. Check traffic, parking and the specific lane before shortlisting.</p><span class="area-tag">Central city area</span>
+              </div>
+            </article>
+            <article class="area-card" data-area="jhunsi">
+              <div class="area-img"><img loading="lazy" src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=80" alt="Modern home exterior"></div>
+              <div class="area-body">
+                <h3>Jhunsi</h3>
+                <p>Located across the Ganga from the central city. Compare bridge access, daily commute, nearby services and the exact approach road for each property.</p><span class="area-tag">Trans-Ganga locality</span>
+              </div>
+            </article>
+            <article class="area-card" data-area="naini">
+              <div class="area-img"><img loading="lazy" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80" alt="Bright residential interior"></div>
+              <div class="area-body">
+                <h3>Naini</h3>
+                <p>A major area south of the Yamuna with residential and industrial zones. Verify the land-use category, connectivity and surrounding development.</p><span class="area-tag">South of the Yamuna</span>
+              </div>
+            </article>
+            <article class="area-card" data-area="jhalwa">
+              <div class="area-img"><img loading="lazy" src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=900&q=80" alt="Modern residential building"></div>
+              <div class="area-body">
+                <h3>Jhalwa</h3>
+                <p>Situated on the western side of Prayagraj. Assess your route to work or education, public transport options and the availability of everyday facilities.</p><span class="area-tag">Western Prayagraj</span>
+              </div>
+            </article>
+            <article class="area-card" data-area="phaphamau">
+              <div class="area-img"><img loading="lazy" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80" alt="Residential living space"></div>
+              <div class="area-body">
+                <h3>Phaphamau</h3>
+                <p>North of the main city across the Ganga. Consider bridge travel, flood-related information where relevant and access to essential services.</p><span class="area-tag">North of the Ganga</span>
+              </div>
+            </article>
+            <article class="area-card" data-area="all">
+              <div class="area-img"><img loading="lazy" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" alt="Residential property details"></div>
+              <div class="area-body">
+                <h3>Compare before you commit</h3>
+                <p>Visit at different times of day. Check road width, drainage, water supply, power, noise levels and the actual boundaries on site.</p><span class="area-tag">Practical buyer checklist</span>
+              </div>
+            </article>
+          </div>
+          <p id="noAreas" style="display:none;color:#66736d;font-size:13px">No matching area guide. Choose another option.</p>
+        </div>
+      </section>
+      <section class="guide" id="guidance">
+        <div class="wrap guide-grid">
+          <div class="guide-visual"><img loading="lazy" src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1100&q=85" alt="Thoughtfully designed home interior"></div>
+          <div class="guide-copy">
+            <div class="eyebrow">Make an informed decision</div>
+            <h2>Buying property should begin with clarity.</h2>
+            <p>Before paying a token amount or signing an agreement, understand the property, the seller’s authority and the documents involved. Engage an independent property lawyer for legal verification.</p>
+            <div class="steps">
+              <div class="step"><span class="step-num">01</span>
+                <div><strong>Define your requirement</strong>
+                  <p>Set your intended use, preferred localities, commute needs and a realistic total budget.</p>
+                </div>
+              </div>
+              <div class="step"><span class="step-num">02</span>
+                <div><strong>Inspect the property in person</strong>
+                  <p>Check the actual site, boundaries, access road, utilities, construction quality and surrounding area.</p>
+                </div>
+              </div>
+              <div class="step"><span class="step-num">03</span>
+                <div><strong>Verify title and approvals</strong>
+                  <p>Have a qualified lawyer check ownership chain, encumbrances, land use, approvals and applicable records.</p>
+                </div>
+              </div>
+              <div class="step"><span class="step-num">04</span>
+                <div><strong>Document every payment</strong>
+                  <p>Use a written agreement reviewed by your lawyer. Avoid cash-only requests and rushed commitments.</p>
+                </div>
+              </div>
+            </div><a class="btn" href="#checklist">View due-diligence checklist ↗</a>
+          </div>
+        </div>
+      </section>
+      <section class="checklist" id="checklist">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <div class="eyebrow">Protect your decision</div>
+              <h2 class="serif">What to verify before buying</h2>
+            </div>
+            <p>Requirements vary by property type and transaction. Treat this as a starting checklist, not legal advice or confirmation that any property is approved.</p>
+          </div>
+          <div class="check-grid">
+            <div class="check">
+              <div class="check-icon">01 /</div>
+              <h3>Ownership & title</h3>
+              <p>Ask a lawyer to examine title documents, ownership chain, seller identity and authority to sell.</p>
+            </div>
+            <div class="check">
+              <div class="check-icon">02 /</div>
+              <h3>Land records</h3>
+              <p>Cross-check relevant revenue records, plot details, boundaries and mutation status with official sources.</p>
+            </div>
+            <div class="check">
+              <div class="check-icon">03 /</div>
+              <h3>Approvals & use</h3>
+              <p>Confirm sanctioned plans, completion or occupancy documents where applicable, and permitted land use.</p>
+            </div>
+            <div class="check">
+              <div class="check-icon">04 /</div>
+              <h3>Liabilities</h3>
+              <p>Check for mortgages, liens, litigation, unpaid dues, easements and other encumbrances.</p>
+            </div>
+          </div>
+          <div class="notice"><strong>Important:</strong> For projects covered by RERA, independently verify the project and promoter details on the official Uttar Pradesh RERA portal. Do not rely only on a brochure, agent message or website badge. Also verify applicable local development authority permissions and registration requirements.</div>
+        </div>
+      </section>
+      <section class="contact" id="contact">
+        <div class="wrap contact-grid">
+          <div class="contact-copy">
+            <div class="eyebrow">Start with the right questions</div>
+            <h2>Tell us what you’re looking for.</h2>
+            <p>Use this enquiry form to prepare a property brief. This demonstration page does not represent a verified brokerage, does not accept payments and is not connected to a property agent.</p>
+            <div class="contact-info"><strong>Location focus</strong><br>Prayagraj, Uttar Pradesh, India<br><br><strong>Official information</strong><br><a href="https://up-rera.in/" target="_blank" rel="noopener">Uttar Pradesh RERA ↗</a><br><a href="https://www.pda-prayagraj.org/" target="_blank" rel="noopener">Prayagraj Development Authority ↗</a></div>
+          </div>
+          <form class="form-card" id="enquiryForm">
+            <div class="form-grid">
+              <div class="field"><label for="name">Your name</label><input id="name" name="name" placeholder="Enter your name" required></div>
+              <div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" inputmode="tel" placeholder="Your contact number" required></div>
+              <div class="field"><label for="interest">I’m interested in</label><select id="interest" name="interest">
+                  <option>Buying a home</option>
+                  <option>Residential plot</option>
+                  <option>Apartment / flat</option>
+                  <option>Commercial property</option>
+                  <option>General guidance</option>
+                </select></div>
+              <div class="field"><label for="locality">Preferred locality</label><select id="locality" name="locality">
+                  <option>Not decided</option>
+                  <option>Civil Lines</option>
+                  <option>Jhunsi</option>
+                  <option>Naini</option>
+                  <option>Jhalwa</option>
+                  <option>Phaphamau</option>
+                  <option>Other area</option>
+                </select></div>
+              <div class="field full"><label for="budget">Approximate budget (optional)</label><input id="budget" name="budget" placeholder="e.g. Your preferred budget range"></div>
+              <div class="field full"><label for="message">Additional requirements</label><textarea id="message" name="message" placeholder="Share your requirements, timeline or questions"></textarea></div>
+            </div>
+            <button class="btn btn-dark" type="submit">Prepare enquiry ↗</button>
+            <div class="form-message" id="formMessage" role="status">Your enquiry text is ready to copy. This demo does not send or store your information.</div>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer-main">
+          <div><a class="brand" href="#home"><span class="brand-mark">P</span><span><span class="brand-name" style="color:white">Prayag Property Guide</span><span class="brand-sub" style="color:#aebbb2">REAL ESTATE · PRAYAGRAJ</span></span></a>
+            <p>A property research and buyer-education concept focused on Prayagraj. No brokerage, listing inventory or professional credentials are claimed on this demo website.</p>
+          </div>
+          <div class="footer-links"><a href="#locations">Local areas</a><a href="#guidance">Buying guide</a><a href="#checklist">Due diligence</a><a href="#contact">Enquiry</a></div>
+        </div>
+        <div class="copyright"><span>© <span id="year"></span> Prayag Property Guide. Informational concept website.</span><span>Verify all property facts independently before making a decision.</span></div>
+      </div>
+    </footer>
+    <div class="mobile-cta"><a class="btn btn-dark" href="#locations">Explore areas</a><a class="btn" href="#contact">Enquire ↗</a></div>
+    <script src="js/main.js"></script>
+  </body>
+</html>
